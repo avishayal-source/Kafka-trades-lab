@@ -1,0 +1,12 @@
+confluent-kafka[avro,schema-registry]==2.6.1
+websockets==14.1
+python-dotenv==1.0.1
+clickhouse-connect==0.8.14
+numpy==2.2.3
+openai==1.61.0
+anthropic==0.45.2
+httpx==0.28.1
+prometheus-client==0.21.1
+structlog==25.1.0
+pydantic==2.10.6
+pydantic-settings==2.7.1
